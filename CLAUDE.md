@@ -6,7 +6,7 @@ previous Claude Code session learned building this site.
 There is also a **long-form handoff pack** kept OUTSIDE this repo, because this
 repo is public and the pack contains client-internal operational detail. Ask
 the user for `the-roaming-agency-handoff` (a folder or ZIP) and read its
-`README-START-HERE.md` once at the start of your first session. If you do not
+`README.md` once at the start of your first session. If you do not
 have it, this file alone still covers the rules.
 
 ---
